@@ -112,3 +112,44 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Local agent scratch scripts and capture output (not game content)
+/AgentScripts/
+/Screenshots/
+
+# Cursor / VS Code local workspace files
+.vscode/
+
+# Third-party / sample asset packs — keep local for now; push later when needed
+/[Aa]ssets/TerrainDemoScene_URP/
+/[Aa]ssets/TerrainDemoScene_URP.meta
+/[Aa]ssets/TerrainSampleAssets/
+/[Aa]ssets/TerrainSampleAssets.meta
+/[Aa]ssets/Flooded_Grounds/
+/[Aa]ssets/Flooded_Grounds.meta
+/[Aa]ssets/Survivalist/
+/[Aa]ssets/Survivalist.meta
+/[Aa]ssets/Starter Assets/
+/[Aa]ssets/Starter Assets.meta
+/[Aa]ssets/Wild Boar/
+/[Aa]ssets/Wild Boar.meta
+/[Aa]ssets/Female Zombie/
+/[Aa]ssets/Female Zombie.meta
+/[Aa]ssets/living birds/
+/[Aa]ssets/living birds.meta
+/[Aa]ssets/TextMesh Pro/
+/[Aa]ssets/TextMesh Pro.meta
+/[Aa]ssets/_TerrainAutoUpgrade/
+/[Aa]ssets/_TerrainAutoUpgrade.meta
+
+# Root-level terrain scratch/backup assets (canonical data lives under Assets/_Project)
+/[Aa]ssets/IslandTerrain_Active.asset
+/[Aa]ssets/IslandTerrain_Active.asset.meta
+/[Aa]ssets/New Terrain 1.asset
+/[Aa]ssets/New Terrain 1.asset.meta
+/[Aa]ssets/TerrainData_Backup.asset
+/[Aa]ssets/TerrainData_Backup.asset.meta
+
+# HDRP leftovers in a URP project
+/[Aa]ssets/HDRPDefaultResources/
+/[Aa]ssets/HDRPDefaultResources.meta
